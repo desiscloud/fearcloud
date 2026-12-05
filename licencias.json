@@ -236,7 +236,7 @@
     },
     {
       "cuit": "20207616444",
-      "estado": true,
+      "estado": false,
       "razonsocial": "fabio framarin",
       "nombrecomercial": "pintushop"
     },
